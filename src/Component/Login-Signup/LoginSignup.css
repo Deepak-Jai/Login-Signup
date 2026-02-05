@@ -1,0 +1,38 @@
+body{
+    background-color: black;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 200px;
+    
+}
+.container{ 
+    text-align: center;
+    background-color: rgb(160, 160, 206);
+    padding: 100px;
+   
+
+}
+.header{
+    background-color: aqua;
+    padding: 30px;
+    display: flex;
+    justify-content: center;
+
+    text-align: center;
+}
+.submit-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px;
+    gap: 60px;
+}
+.forgot-password {
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+.forgot-password span {
+  color: red;
+  cursor: pointer;
+}
